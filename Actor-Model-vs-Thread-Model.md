@@ -17,3 +17,11 @@ Si dos o más hilos están listos para ejecutarse, pueden tener la misma priorid
 Los actores poseen una cola de mensajes en estado compartido que ayuda a evitar problemas de deadlocks.
 Los actores utilizan menos recursos que los threads.
 
+## Bibliografía 
+
+Alonso, J. S. (2015, 26 octubre). Introducción a Akka para Java con ejemplos. Adictos al trabajo. https://www.adictosaltrabajo.com/2015/10/26/introduccion-a-akka-para-java-con-ejemplos/
+
+Difference in definition of Actors vs Threads? (2017, 12 noviembre). Stack Overflow. https://stackoverflow.com/questions/47248820/difference-in-definition-of-actors-vs-threads#:%7E:text=Actors%20are%20at%20a%20higher,about%20how%20Actor%20uses%20Threads.
+
+Onsurbe, J. (2021, 9 marzo). ¿Qué son los sistemas de actores? Una breve aproximación. BBVA Next Technologies. https://www.bbvanexttechnologies.com/blogs/que-son-los-sistemas-de-actores-una-breve-aproximacion/
+
